@@ -144,6 +144,7 @@ A solução apresentada é um **site de vendas completo e intuitivo**, que forne
 
 ---
 # **Diagrama de Caso de Uso:**
-![image](https://github.com/user-attachments/assets/0453fced-fd7f-433f-9298-5d5e44645e77)
+![image](https://github.com/user-attachments/assets/6515297e-ee94-4c60-b4a2-b10c6e26cb43)
+
 
 
